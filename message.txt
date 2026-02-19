@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+Message from main branch - version 2
+=======
+Message from feature branch - version 2
+>>>>>>> feature-greeting
